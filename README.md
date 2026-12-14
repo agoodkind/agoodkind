@@ -3,10 +3,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=agoodkind)
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/overview.svg?cache=20261214b#gh-dark-mode-only" /><img align="top" width="360" alt="GitHub overview" src="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/overview.svg?cache=20261214b" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/languages.svg?cache=20261214b#gh-dark-mode-only" /><img align="top" width="360" alt="GitHub languages" src="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/languages.svg?cache=20261214b" /></picture>
-</p>
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/top_repos.svg?cache=20261214b#gh-dark-mode-only" /><img align="top" width="360" alt="GitHub top repos" src="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/top_repos.svg?cache=20261214b" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/column_left.svg?cache=20261214c#gh-dark-mode-only" /><img align="top" width="415" alt="GitHub statistics and top repositories" src="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/column_left.svg?cache=20261214c" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/column_right.svg?cache=20261214c#gh-dark-mode-only" /><img align="top" width="415" alt="Languages used" src="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/column_right.svg?cache=20261214c" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/contributions_3d.svg?cache=20261214c#gh-dark-mode-only" /><img align="top" width="834" alt="3D contribution graph" src="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/contributions_3d.svg?cache=20261214c" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/snake.svg?cache=20261214c#gh-dark-mode-only" /><img align="top" width="834" alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/agoodkind/agoodkind/main/generated/snake.svg?cache=20261214c" /></picture>
 </p>
