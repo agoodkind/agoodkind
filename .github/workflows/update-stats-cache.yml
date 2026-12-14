@@ -1,4 +1,4 @@
-name: Update Stats Cache Key
+name: Update Stats Cards
 
 on:
   schedule:
@@ -31,23 +31,34 @@ jobs:
           go-version-file: go.mod
           cache: true
 
-      - name: Update README stats image cache keys
-        run: |
-          set -x
-          cache_key="$(git -C "$GITHUB_WORKSPACE" rev-parse --short=12 HEAD)"
-          go run ./cmd/stats-gh-readme-cache -cache "$cache_key"
+      - name: Build stats generator
+        run: go build -o "$RUNNER_TEMP/stats-gh" ./cmd/stats-gh
 
-      - name: Commit README cache keys
+      - name: Generate stats cards
+        working-directory: profile
+        env:
+          GH_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Set the ACCESS_TOKEN repository secret to a personal access token."
+            exit 1
+          fi
+          "$RUNNER_TEMP/stats-gh" -config "$GITHUB_WORKSPACE/config.toml" generate
+
+      - name: Update README stats image cache keys
+        run: go run ./cmd/stats-gh-readme-cache -cache "$GITHUB_RUN_ID"
+
+      - name: Commit stats cards
         run: |
           set -x
           git -C "$GITHUB_WORKSPACE/profile" config user.name "agoodkind-gh-bot"
           git -C "$GITHUB_WORKSPACE/profile" config user.email "gh-bots@goodkind.io"
-          git -C "$GITHUB_WORKSPACE/profile" status --short README.md
-          git -C "$GITHUB_WORKSPACE/profile" add README.md
+          git -C "$GITHUB_WORKSPACE/profile" status --short README.md generated
+          git -C "$GITHUB_WORKSPACE/profile" add README.md generated
           if git -C "$GITHUB_WORKSPACE/profile" diff --cached --quiet; then
-            echo "no README changes to commit"
+            echo "no stats card changes to commit"
             exit 0
           fi
           git -C "$GITHUB_WORKSPACE/profile" diff --cached --stat
-          git -C "$GITHUB_WORKSPACE/profile" commit -m "Update stats image cache keys"
+          git -C "$GITHUB_WORKSPACE/profile" commit -m "Update stats cards"
           git -C "$GITHUB_WORKSPACE/profile" push origin HEAD:main
