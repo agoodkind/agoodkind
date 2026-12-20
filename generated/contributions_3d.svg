@@ -40,7 +40,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Aria
 </style>
 <rect x="5" y="5" width="824" height="384" rx="6" class="background" />
 <text x="26" y="36" class="title">Alex Goodkind&#39;s Contributions</text>
-<text x="808" y="36" class="dates">Dec 14, 2025 to Dec 18, 2026</text>
+<text x="808" y="36" class="dates">Dec 14, 2025 to Dec 19, 2026</text>
 <g class="day l1"><path d="M97.0 81.2L108.5 84.6L99.9 90.2L88.4 86.7Z"/><path d="M88.4 86.7L99.9 90.2v30.8L88.4 117.6Z"/><path d="M108.5 84.6L99.9 90.2v30.8L108.5 115.4Z"/></g>
 <g class="day l1"><path d="M87.0 95.7L98.5 99.2L89.9 104.8L78.4 101.3Z"/><path d="M78.4 101.3L89.9 104.8v22.8L78.4 124.1Z"/><path d="M98.5 99.2L89.9 104.8v22.8L98.5 121.9Z"/></g>
 <g class="day l1"><path d="M77.0 90.2L88.5 93.7L79.9 99.2L68.4 95.8Z"/><path d="M68.4 95.8L79.9 99.2v34.8L68.4 130.6Z"/><path d="M88.5 93.7L79.9 99.2v34.8L88.5 128.4Z"/></g>
@@ -410,5 +410,6 @@ text { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Aria
 <g class="day l1"><path d="M773.8 296.4L785.3 299.9L776.7 305.4L765.2 302.0Z"/><path d="M765.2 302.0L776.7 305.4v36.6L765.2 338.6Z"/><path d="M785.3 299.9L776.7 305.4v36.6L785.3 336.4Z"/></g>
 <g class="day l1"><path d="M763.8 309.3L775.3 312.7L766.7 318.3L755.2 314.9Z"/><path d="M755.2 314.9L766.7 318.3v30.2L755.2 345.1Z"/><path d="M775.3 312.7L766.7 318.3v30.2L775.3 342.9Z"/></g>
 <g class="day l1"><path d="M753.8 328.0L765.3 331.5L756.7 337.1L745.2 333.6Z"/><path d="M745.2 333.6L756.7 337.1v18.0L745.2 351.6Z"/><path d="M765.3 331.5L756.7 337.1v18.0L765.3 349.4Z"/></g>
-<g class="day l1"><path d="M743.8 331.5L755.3 335.0L746.7 340.5L735.2 337.1Z"/><path d="M735.2 337.1L746.7 340.5v21.0L735.2 358.1Z"/><path d="M755.3 335.0L746.7 340.5v21.0L755.3 355.9Z"/></g>
+<g class="day l1"><path d="M743.8 322.9L755.3 326.3L746.7 331.9L735.2 328.5Z"/><path d="M735.2 328.5L746.7 331.9v29.6L735.2 358.1Z"/><path d="M755.3 326.3L746.7 331.9v29.6L755.3 355.9Z"/></g>
+<g class="day l1"><path d="M733.8 317.1L745.3 320.5L736.7 326.1L725.2 322.7Z"/><path d="M725.2 322.7L736.7 326.1v41.9L725.2 364.6Z"/><path d="M745.3 320.5L736.7 326.1v41.9L745.3 362.4Z"/></g>
 </svg>
