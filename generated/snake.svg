@@ -1151,7 +1151,7 @@
 <rect x="807" y="89" class="s l0"/>
 <rect x="807" y="89" class="s e l2" style="animation-name:e368"/>
 <rect x="807" y="104" class="s l0"/>
-<rect x="807" y="104" class="s e l1" style="animation-name:e369"/>
+<rect x="807" y="104" class="s e l2" style="animation-name:e369"/>
 <rect x="2" y="2" width="8" height="8" rx="4" class="snake" style="animation-delay:-42.7s"/>
 <rect x="1" y="1" width="10" height="10" rx="4" class="snake" style="animation-delay:-42.8s"/>
 <rect x="0" y="0" width="12" height="12" rx="4" class="snake" style="animation-delay:-42.9s"/>
