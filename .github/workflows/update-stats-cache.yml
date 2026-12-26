@@ -49,16 +49,8 @@ jobs:
         run: go run ./cmd/stats-gh-readme-cache -cache "$GITHUB_RUN_ID"
 
       - name: Commit stats cards
-        run: |
-          set -x
-          git -C "$GITHUB_WORKSPACE/profile" config user.name "agoodkind-gh-bot"
-          git -C "$GITHUB_WORKSPACE/profile" config user.email "gh-bots@goodkind.io"
-          git -C "$GITHUB_WORKSPACE/profile" status --short README.md generated
-          git -C "$GITHUB_WORKSPACE/profile" add README.md generated
-          if git -C "$GITHUB_WORKSPACE/profile" diff --cached --quiet; then
-            echo "no stats card changes to commit"
-            exit 0
-          fi
-          git -C "$GITHUB_WORKSPACE/profile" diff --cached --stat
-          git -C "$GITHUB_WORKSPACE/profile" commit -m "Update stats cards"
-          git -C "$GITHUB_WORKSPACE/profile" push origin HEAD:main
+        working-directory: profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_BRANCH: ${{ github.ref_name }}
+        run: .github/scripts/commit-stats.sh

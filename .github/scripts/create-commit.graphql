@@ -1,0 +1,10 @@
+mutation ($input: CreateCommitOnBranchInput!) {
+  createCommitOnBranch(input: $input) {
+    commit {
+      oid
+      signature {
+        isValid
+      }
+    }
+  }
+}
