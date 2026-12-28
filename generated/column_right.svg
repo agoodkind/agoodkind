@@ -32,129 +32,125 @@ text {
 <text x="25" y="31" class="title">Alex Goodkind&#39;s Languages Used</text>
 <clipPath id="bar"><rect x="21" y="45" width="373" height="8" rx="4" /></clipPath>
 <g clip-path="url(#bar)"><rect x="21" y="45" width="373" height="8" class="track" />
-<rect x="21" y="45" width="156.17305898765377" height="8" fill="#00ADD8" />
-<rect x="178.67305898765377" y="45" width="74.40829306899201" height="8" fill="#F05138" />
-<rect x="254.58135205664578" y="45" width="16.796965471096843" height="8" fill="#89e051" />
-<rect x="272.87831752774264" y="45" width="15.110661093376109" height="8" fill="#844FBA" />
-<rect x="289.48897862111875" y="45" width="14.745688750088433" height="8" fill="#427819" />
-<rect x="305.7346673712072" y="45" width="13.729855914915342" height="8" fill="#f1e05a" />
-<rect x="320.9645232861225" y="45" width="11.369483230836058" height="8" fill="#555555" />
-<rect x="333.8340065169586" y="45" width="7.744657123839945" height="8" fill="#00ADD8" />
-<rect x="343.07866364079854" y="45" width="5.289617263358798" height="8" fill="#0298c3" />
-<rect x="349.86828090415736" y="45" width="3.6133424093959103" height="8" fill="#b07219" />
-<rect x="354.98162331355326" y="45" width="3.4677327495509873" height="8" fill="#3572A5" />
-<rect x="359.94935606310423" y="45" width="2.9384067021445066" height="8" fill="#dea584" />
-<rect x="364.38776276524874" y="45" width="2.300300489135147" height="8" fill="#000080" />
-<rect x="368.1880632543839" y="45" width="1.7236622320626238" height="8" fill="#e34c26" />
-<rect x="371.4117254864465" y="45" width="1.5794498898752027" height="8" fill="#1F1F1F" />
-<rect x="374.49117537632173" y="45" width="1.5786958093240857" height="8" fill="#74283c" />
-<rect x="377.5698711856458" y="45" width="1.2598294579406755" height="8" fill="#3178c6" />
-<rect x="380.3297006435865" y="45" width="1.0487025585982308" height="8" fill="#384d54" />
-<rect x="382.8784032021847" y="45" width="0.6733487800966538" height="8" fill="#701516" />
-<rect x="385.05175198228136" y="45" width="0.5" height="8" fill="#66D0DD" />
-<rect x="386.7811479358754" y="45" width="0.5" height="8" fill="#4F5D95" />
-<rect x="388.48730074982257" y="45" width="0.5" height="8" fill="#f34b7d" />
-<rect x="389.79501534435246" y="45" width="0.5" height="8" fill="#438eff" />
-<rect x="391.0573060661265" y="45" width="0.5" height="8" fill="#c7254e" />
-<rect x="392.0406815221097" y="45" width="0.5" height="8" fill="#c30e9b" />
-<rect x="392.9766500376229" y="45" width="0.5" height="8" fill="#a52a22" />
-<rect x="393.3724633877701" y="45" width="0.5" height="8" fill="#663399" />
-<rect x="393.73930582930234" y="45" width="0.5" height="8" fill="#6866fb" />
-<rect x="393.820952613549" y="45" width="0.5" height="8" fill="#7e7eff" />
-<rect x="393.893439809938" y="45" width="0.5" height="8" fill="#341708" />
-<rect x="393.95434077787587" y="45" width="0.5" height="8" fill="#6E4C13" />
+<rect x="21" y="45" width="156.5628345680739" height="8" fill="#00ADD8" />
+<rect x="179.0628345680739" y="45" width="73.34746820943347" height="8" fill="#F05138" />
+<rect x="253.91030277750735" y="45" width="16.579128608296003" height="8" fill="#89e051" />
+<rect x="271.98943138580336" y="45" width="16.150034248324346" height="8" fill="#844FBA" />
+<rect x="289.6394656341277" y="45" width="14.50626507663143" height="8" fill="#427819" />
+<rect x="305.64573071075915" y="45" width="13.456806825722525" height="8" fill="#f1e05a" />
+<rect x="320.6025375364817" y="45" width="11.19282425859927" height="8" fill="#555555" />
+<rect x="333.29536179508096" y="45" width="7.269952846358599" height="8" fill="#00ADD8" />
+<rect x="342.06531464143956" y="45" width="5.193192623791915" height="8" fill="#0298c3" />
+<rect x="348.75850726523146" y="45" width="3.9898032739524254" height="8" fill="#3572A5" />
+<rect x="354.2483105391839" y="45" width="3.542226683364473" height="8" fill="#b07219" />
+<rect x="359.2905372225483" y="45" width="2.7069979589487483" height="8" fill="#dea584" />
+<rect x="363.4975351814971" y="45" width="2.249097393279825" height="8" fill="#000080" />
+<rect x="367.2466325747769" y="45" width="1.6788531643446523" height="8" fill="#e34c26" />
+<rect x="370.4254857391216" y="45" width="1.5357074214234805" height="8" fill="#1F1F1F" />
+<rect x="373.46119316054506" y="45" width="1.5349640523130086" height="8" fill="#74283c" />
+<rect x="376.49615721285807" y="45" width="1.2211283182953774" height="8" fill="#3178c6" />
+<rect x="379.21728553115344" y="45" width="1.012656385192758" height="8" fill="#384d54" />
+<rect x="381.7299419163462" y="45" width="0.643270788226769" height="8" fill="#701516" />
+<rect x="383.87321270457295" y="45" width="0.5" height="8" fill="#66D0DD" />
+<rect x="385.5780432160764" y="45" width="0.5" height="8" fill="#4F5D95" />
+<rect x="387.25996074829897" y="45" width="0.5" height="8" fill="#f34b7d" />
+<rect x="388.5497397020783" y="45" width="0.5" height="8" fill="#438eff" />
+<rect x="389.79364303693615" y="45" width="0.5" height="8" fill="#663399" />
+<rect x="391.0112567664571" y="45" width="0.5" height="8" fill="#c7254e" />
+<rect x="391.98078204081423" y="45" width="0.5" height="8" fill="#c30e9b" />
+<rect x="392.90401521315175" y="45" width="0.5" height="8" fill="#a52a22" />
+<rect x="393.8144664406396" y="45" width="0.5" height="8" fill="#6866fb" />
+<rect x="393.8949534605667" y="45" width="0.5" height="8" fill="#341708" />
+<rect x="393.95498935132736" y="45" width="0.5" height="8" fill="#6E4C13" />
 </g>
 <g transform="translate(21 80)"><g class="appear" style="animation-delay: 0ms">
-<circle cx="6" cy="-4" r="4" fill="#00ADD8" class="dot" /><text x="17" class="lang strong">Go</text><text x="172" class="percent muted">42.27%</text>
+<circle cx="6" cy="-4" r="4" fill="#00ADD8" class="dot" /><text x="17" class="lang strong">Go</text><text x="172" class="percent muted">42.38%</text>
 </g></g>
-<g transform="translate(21 109.6)"><g class="appear" style="animation-delay: 40ms">
-<circle cx="6" cy="-4" r="4" fill="#F05138" class="dot" /><text x="17" class="lang strong">Swift</text><text x="172" class="percent muted">20.35%</text>
+<g transform="translate(21 111.71428571428572)"><g class="appear" style="animation-delay: 40ms">
+<circle cx="6" cy="-4" r="4" fill="#F05138" class="dot" /><text x="17" class="lang strong">Swift</text><text x="172" class="percent muted">20.07%</text>
 </g></g>
-<g transform="translate(21 139.2)"><g class="appear" style="animation-delay: 80ms">
-<circle cx="6" cy="-4" r="4" fill="#89e051" class="dot" /><text x="17" class="lang strong">Shell</text><text x="172" class="percent muted">4.91%</text>
+<g transform="translate(21 143.42857142857144)"><g class="appear" style="animation-delay: 80ms">
+<circle cx="6" cy="-4" r="4" fill="#89e051" class="dot" /><text x="17" class="lang strong">Shell</text><text x="172" class="percent muted">4.85%</text>
 </g></g>
-<g transform="translate(21 168.8)"><g class="appear" style="animation-delay: 120ms">
-<circle cx="6" cy="-4" r="4" fill="#844FBA" class="dot" /><text x="17" class="lang strong">HCL</text><text x="172" class="percent muted">4.45%</text>
+<g transform="translate(21 175.14285714285714)"><g class="appear" style="animation-delay: 120ms">
+<circle cx="6" cy="-4" r="4" fill="#844FBA" class="dot" /><text x="17" class="lang strong">HCL</text><text x="172" class="percent muted">4.73%</text>
 </g></g>
-<g transform="translate(21 198.4)"><g class="appear" style="animation-delay: 160ms">
-<circle cx="6" cy="-4" r="4" fill="#427819" class="dot" /><text x="17" class="lang strong">Makefile</text><text x="172" class="percent muted">4.36%</text>
+<g transform="translate(21 206.85714285714286)"><g class="appear" style="animation-delay: 160ms">
+<circle cx="6" cy="-4" r="4" fill="#427819" class="dot" /><text x="17" class="lang strong">Makefile</text><text x="172" class="percent muted">4.29%</text>
 </g></g>
-<g transform="translate(21 228)"><g class="appear" style="animation-delay: 200ms">
-<circle cx="6" cy="-4" r="4" fill="#f1e05a" class="dot" /><text x="17" class="lang strong">JavaScript</text><text x="172" class="percent muted">4.08%</text>
+<g transform="translate(21 238.57142857142858)"><g class="appear" style="animation-delay: 200ms">
+<circle cx="6" cy="-4" r="4" fill="#f1e05a" class="dot" /><text x="17" class="lang strong">JavaScript</text><text x="172" class="percent muted">4.01%</text>
 </g></g>
-<g transform="translate(21 257.6)"><g class="appear" style="animation-delay: 240ms">
-<circle cx="6" cy="-4" r="4" fill="#555555" class="dot" /><text x="17" class="lang strong">C</text><text x="172" class="percent muted">3.45%</text>
+<g transform="translate(21 270.2857142857143)"><g class="appear" style="animation-delay: 240ms">
+<circle cx="6" cy="-4" r="4" fill="#555555" class="dot" /><text x="17" class="lang strong">C</text><text x="172" class="percent muted">3.40%</text>
 </g></g>
-<g transform="translate(21 287.20000000000005)"><g class="appear" style="animation-delay: 280ms">
-<circle cx="6" cy="-4" r="4" fill="#00ADD8" class="dot" /><text x="17" class="lang strong">Go Template</text><text x="172" class="percent muted">2.48%</text>
+<g transform="translate(21 302)"><g class="appear" style="animation-delay: 280ms">
+<circle cx="6" cy="-4" r="4" fill="#00ADD8" class="dot" /><text x="17" class="lang strong">Go Template</text><text x="172" class="percent muted">2.35%</text>
 </g></g>
-<g transform="translate(21 316.8)"><g class="appear" style="animation-delay: 320ms">
-<circle cx="6" cy="-4" r="4" fill="#0298c3" class="dot" /><text x="17" class="lang strong">Perl</text><text x="172" class="percent muted">1.82%</text>
+<g transform="translate(21 333.7142857142857)"><g class="appear" style="animation-delay: 320ms">
+<circle cx="6" cy="-4" r="4" fill="#0298c3" class="dot" /><text x="17" class="lang strong">Perl</text><text x="172" class="percent muted">1.79%</text>
 </g></g>
-<g transform="translate(21 346.40000000000003)"><g class="appear" style="animation-delay: 360ms">
-<circle cx="6" cy="-4" r="4" fill="#b07219" class="dot" /><text x="17" class="lang strong">Java</text><text x="172" class="percent muted">1.37%</text>
+<g transform="translate(21 365.42857142857144)"><g class="appear" style="animation-delay: 360ms">
+<circle cx="6" cy="-4" r="4" fill="#3572A5" class="dot" /><text x="17" class="lang strong">Python</text><text x="172" class="percent muted">1.47%</text>
 </g></g>
-<g transform="translate(21 376)"><g class="appear" style="animation-delay: 400ms">
-<circle cx="6" cy="-4" r="4" fill="#3572A5" class="dot" /><text x="17" class="lang strong">Python</text><text x="172" class="percent muted">1.33%</text>
+<g transform="translate(21 397.14285714285717)"><g class="appear" style="animation-delay: 400ms">
+<circle cx="6" cy="-4" r="4" fill="#b07219" class="dot" /><text x="17" class="lang strong">Java</text><text x="172" class="percent muted">1.35%</text>
 </g></g>
-<g transform="translate(21 405.6)"><g class="appear" style="animation-delay: 440ms">
-<circle cx="6" cy="-4" r="4" fill="#dea584" class="dot" /><text x="17" class="lang strong">Rust</text><text x="172" class="percent muted">1.19%</text>
+<g transform="translate(21 428.8571428571429)"><g class="appear" style="animation-delay: 440ms">
+<circle cx="6" cy="-4" r="4" fill="#dea584" class="dot" /><text x="17" class="lang strong">Rust</text><text x="172" class="percent muted">1.13%</text>
 </g></g>
-<g transform="translate(21 435.20000000000005)"><g class="appear" style="animation-delay: 480ms">
-<circle cx="6" cy="-4" r="4" fill="#000080" class="dot" /><text x="17" class="lang strong">Lua</text><text x="172" class="percent muted">1.02%</text>
+<g transform="translate(21 460.57142857142856)"><g class="appear" style="animation-delay: 480ms">
+<circle cx="6" cy="-4" r="4" fill="#000080" class="dot" /><text x="17" class="lang strong">Lua</text><text x="172" class="percent muted">1.01%</text>
 </g></g>
-<g transform="translate(21 464.8)"><g class="appear" style="animation-delay: 520ms">
-<circle cx="6" cy="-4" r="4" fill="#e34c26" class="dot" /><text x="17" class="lang strong">HTML</text><text x="172" class="percent muted">0.86%</text>
+<g transform="translate(21 492.2857142857143)"><g class="appear" style="animation-delay: 520ms">
+<circle cx="6" cy="-4" r="4" fill="#e34c26" class="dot" /><text x="17" class="lang strong">HTML</text><text x="172" class="percent muted">0.85%</text>
 </g></g>
-<g transform="translate(21 494.40000000000003)"><g class="appear" style="animation-delay: 560ms">
-<circle cx="6" cy="-4" r="4" fill="#1F1F1F" class="dot" /><text x="17" class="lang strong">Volt</text><text x="172" class="percent muted">0.83%</text>
+<g transform="translate(21 524)"><g class="appear" style="animation-delay: 560ms">
+<circle cx="6" cy="-4" r="4" fill="#1F1F1F" class="dot" /><text x="17" class="lang strong">Volt</text><text x="172" class="percent muted">0.81%</text>
 </g></g>
-<g transform="translate(21 524)"><g class="appear" style="animation-delay: 600ms">
-<circle cx="6" cy="-4" r="4" fill="#74283c" class="dot" /><text x="17" class="lang strong">Prolog</text><text x="172" class="percent muted">0.83%</text>
+<g transform="translate(221 80)"><g class="appear" style="animation-delay: 600ms">
+<circle cx="6" cy="-4" r="4" fill="#74283c" class="dot" /><text x="17" class="lang strong">Prolog</text><text x="172" class="percent muted">0.81%</text>
 </g></g>
-<g transform="translate(221 80)"><g class="appear" style="animation-delay: 640ms">
-<circle cx="6" cy="-4" r="4" fill="#3178c6" class="dot" /><text x="17" class="lang strong">TypeScript</text><text x="172" class="percent muted">0.74%</text>
+<g transform="translate(221 111.71428571428572)"><g class="appear" style="animation-delay: 640ms">
+<circle cx="6" cy="-4" r="4" fill="#3178c6" class="dot" /><text x="17" class="lang strong">TypeScript</text><text x="172" class="percent muted">0.73%</text>
 </g></g>
-<g transform="translate(221 109.6)"><g class="appear" style="animation-delay: 680ms">
-<circle cx="6" cy="-4" r="4" fill="#384d54" class="dot" /><text x="17" class="lang strong">Dockerfile</text><text x="172" class="percent muted">0.68%</text>
+<g transform="translate(221 143.42857142857144)"><g class="appear" style="animation-delay: 680ms">
+<circle cx="6" cy="-4" r="4" fill="#384d54" class="dot" /><text x="17" class="lang strong">Dockerfile</text><text x="172" class="percent muted">0.67%</text>
 </g></g>
-<g transform="translate(221 139.2)"><g class="appear" style="animation-delay: 720ms">
-<circle cx="6" cy="-4" r="4" fill="#701516" class="dot" /><text x="17" class="lang strong">Ruby</text><text x="172" class="percent muted">0.58%</text>
+<g transform="translate(221 175.14285714285714)"><g class="appear" style="animation-delay: 720ms">
+<circle cx="6" cy="-4" r="4" fill="#701516" class="dot" /><text x="17" class="lang strong">Ruby</text><text x="172" class="percent muted">0.57%</text>
 </g></g>
-<g transform="translate(221 168.8)"><g class="appear" style="animation-delay: 760ms">
+<g transform="translate(221 206.85714285714286)"><g class="appear" style="animation-delay: 760ms">
 <circle cx="6" cy="-4" r="4" fill="#66D0DD" class="dot" /><text x="17" class="lang strong">templ</text><text x="172" class="percent muted">0.46%</text>
 </g></g>
-<g transform="translate(221 198.4)"><g class="appear" style="animation-delay: 800ms">
-<circle cx="6" cy="-4" r="4" fill="#4F5D95" class="dot" /><text x="17" class="lang strong">PHP</text><text x="172" class="percent muted">0.46%</text>
+<g transform="translate(221 238.57142857142858)"><g class="appear" style="animation-delay: 800ms">
+<circle cx="6" cy="-4" r="4" fill="#4F5D95" class="dot" /><text x="17" class="lang strong">PHP</text><text x="172" class="percent muted">0.45%</text>
 </g></g>
-<g transform="translate(221 228)"><g class="appear" style="animation-delay: 840ms">
+<g transform="translate(221 270.2857142857143)"><g class="appear" style="animation-delay: 840ms">
 <circle cx="6" cy="-4" r="4" fill="#f34b7d" class="dot" /><text x="17" class="lang strong">C&#43;&#43;</text><text x="172" class="percent muted">0.35%</text>
 </g></g>
-<g transform="translate(221 257.6)"><g class="appear" style="animation-delay: 880ms">
-<circle cx="6" cy="-4" r="4" fill="#438eff" class="dot" /><text x="17" class="lang strong">Objective-C</text><text x="172" class="percent muted">0.34%</text>
+<g transform="translate(221 302)"><g class="appear" style="animation-delay: 880ms">
+<circle cx="6" cy="-4" r="4" fill="#438eff" class="dot" /><text x="17" class="lang strong">Objective-C</text><text x="172" class="percent muted">0.33%</text>
 </g></g>
-<g transform="translate(221 287.20000000000005)"><g class="appear" style="animation-delay: 920ms">
+<g transform="translate(221 333.7142857142857)"><g class="appear" style="animation-delay: 920ms">
+<circle cx="6" cy="-4" r="4" fill="#663399" class="dot" /><text x="17" class="lang strong">CSS</text><text x="172" class="percent muted">0.33%</text>
+</g></g>
+<g transform="translate(221 365.42857142857144)"><g class="appear" style="animation-delay: 960ms">
 <circle cx="6" cy="-4" r="4" fill="#c7254e" class="dot" /><text x="17" class="lang strong">jq</text><text x="172" class="percent muted">0.26%</text>
 </g></g>
-<g transform="translate(221 316.8)"><g class="appear" style="animation-delay: 960ms">
+<g transform="translate(221 397.14285714285717)"><g class="appear" style="animation-delay: 1000ms">
 <circle cx="6" cy="-4" r="4" fill="#c30e9b" class="dot" /><text x="17" class="lang strong">Awk</text><text x="172" class="percent muted">0.25%</text>
 </g></g>
-<g transform="translate(221 346.40000000000003)"><g class="appear" style="animation-delay: 1000ms">
-<circle cx="6" cy="-4" r="4" fill="#a52a22" class="dot" /><text x="17" class="lang strong">Jinja</text><text x="172" class="percent muted">0.11%</text>
+<g transform="translate(221 428.8571428571429)"><g class="appear" style="animation-delay: 1040ms">
+<circle cx="6" cy="-4" r="4" fill="#a52a22" class="dot" /><text x="17" class="lang strong">Jinja</text><text x="172" class="percent muted">0.24%</text>
 </g></g>
-<g transform="translate(221 376)"><g class="appear" style="animation-delay: 1040ms">
-<circle cx="6" cy="-4" r="4" fill="#663399" class="dot" /><text x="17" class="lang strong">CSS</text><text x="172" class="percent muted">0.10%</text>
-</g></g>
-<g transform="translate(221 405.6)"><g class="appear" style="animation-delay: 1080ms">
+<g transform="translate(221 460.57142857142856)"><g class="appear" style="animation-delay: 1080ms">
 <circle cx="6" cy="-4" r="4" fill="#6866fb" class="dot" /><text x="17" class="lang strong">Objective-C&#43;&#43;</text><text x="172" class="percent muted">0.02%</text>
 </g></g>
-<g transform="translate(221 435.20000000000005)"><g class="appear" style="animation-delay: 1120ms">
-<circle cx="6" cy="-4" r="4" fill="#7e7eff" class="dot" /><text x="17" class="lang strong">Nix</text><text x="172" class="percent muted">0.02%</text>
-</g></g>
-<g transform="translate(221 464.8)"><g class="appear" style="animation-delay: 1160ms">
+<g transform="translate(221 492.2857142857143)"><g class="appear" style="animation-delay: 1120ms">
 <circle cx="6" cy="-4" r="4" fill="#341708" class="dot" /><text x="17" class="lang strong">Forth</text><text x="172" class="percent muted">0.02%</text>
 </g></g>
-<g transform="translate(221 494.40000000000003)"><g class="appear" style="animation-delay: 1200ms">
+<g transform="translate(221 524)"><g class="appear" style="animation-delay: 1160ms">
 <circle cx="6" cy="-4" r="4" fill="#6E4C13" class="dot" /><text x="17" class="lang strong">Assembly</text><text x="172" class="percent muted">0.01%</text>
 </g></g>
 </g>
